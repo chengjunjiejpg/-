@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="eb7e41ad-76f0-4be1-ba4e-30617299aa0a" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/main/java/com/brainco/flink/function/SleepStatisticsProcessFunction.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\apache-maven-3.6.3" />
+        <option name="localRepository" value="E:\Repository" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\apache-maven-3.6.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="environmentProperties">
+      <map>
+        <entry key="JAVA_TOOL_OPTIONS" value="-Dfile.encoding=UTF-8" />
+      </map>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="37pDucHPbmCmbAT90t2zO2AUsKr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Maven.sleep-statistics-flink [clean].executor": "Run",
+    "Maven.sleep-statistics-flink [compile].executor": "Run",
+    "Maven.sleep-statistics-flink [package].executor": "Run",
+    "Maven.sleep-statistics-flink [verify].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "master",
+    "javascript.add.imports.on.the.completion": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/QQ/下载/新建文件夹/flink_data_processing/flink_data_processing",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDK",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner",
+    "typescript.add.imports.on.the.completion": "false",
+    "vue.rearranger.settings.migration": "true",
+    "应用程序.SleepStatisticsJob.executor": "Run"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql",
+      "mysql_aurora"
+    ]
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\sung\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eb7e41ad-76f0-4be1-ba4e-30617299aa0a" name="更改" comment="" />
+      <created>1716174736060</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1716174736060</updated>
+      <workItem from="1716174994770" duration="1687000" />
+      <workItem from="1767591346362" duration="662000" />
+      <workItem from="1769760005910" duration="1676000" />
+      <workItem from="1769761698270" duration="3987000" />
+      <workItem from="1769765953670" duration="1788000" />
+      <workItem from="1769776993229" duration="2564000" />
+      <workItem from="1769825081348" duration="646000" />
+      <workItem from="1769825980125" duration="1581000" />
+      <workItem from="1769943994153" duration="2265000" />
+      <workItem from="1769950606387" duration="995000" />
+      <workItem from="1769952612037" duration="1127000" />
+      <workItem from="1770019206831" duration="73000" />
+      <workItem from="1770019291491" duration="17000" />
+      <workItem from="1770019415817" duration="187000" />
+      <workItem from="1770019714993" duration="3633000" />
+      <workItem from="1770023664199" duration="8377000" />
+      <workItem from="1770105459162" duration="339000" />
+      <workItem from="1770108184446" duration="64000" />
+      <workItem from="1770110268385" duration="7048000" />
+      <workItem from="1770173740798" duration="1682000" />
+      <workItem from="1770175437283" duration="5976000" />
+      <workItem from="1770205200840" duration="2270000" />
+      <workItem from="1770259213569" duration="6801000" />
+      <workItem from="1770296064883" duration="1880000" />
+      <workItem from="1770341203021" duration="4928000" />
+      <workItem from="1770699262463" duration="2851000" />
+      <workItem from="1770979003838" duration="2343000" />
+      <workItem from="1771071923081" duration="1098000" />
+      <workItem from="1771073038000" duration="650000" />
+      <workItem from="1771073699296" duration="907000" />
+      <workItem from="1771076760180" duration="26000" />
+      <workItem from="1771076811974" duration="18000" />
+      <workItem from="1771077507612" duration="799000" />
+      <workItem from="1771078316432" duration="916000" />
+      <workItem from="1771079266706" duration="570000" />
+      <workItem from="1771079961044" duration="905000" />
+      <workItem from="1771080916526" duration="59000" />
+      <workItem from="1771982246787" duration="3182000" />
+      <workItem from="1771989837876" duration="12380000" />
+      <workItem from="1772112207609" duration="1733000" />
+      <workItem from="1772116997824" duration="18000" />
+      <workItem from="1772157668784" duration="6204000" />
+      <workItem from="1772195535684" duration="3802000" />
+      <workItem from="1772199775861" duration="60000" />
+      <workItem from="1772241973508" duration="17099000" />
+      <workItem from="1772286509663" duration="1946000" />
+      <workItem from="1772346217524" duration="12095000" />
+      <workItem from="1772414085352" duration="16088000" />
+      <workItem from="1772502450662" duration="7610000" />
+      <workItem from="1772515209786" duration="2161000" />
+      <workItem from="1772517397534" duration="5356000" />
+      <workItem from="1772524315824" duration="12164000" />
+      <workItem from="1772589454810" duration="14626000" />
+      <workItem from="1772634035040" duration="2369000" />
+      <workItem from="1772673695071" duration="4595000" />
+      <workItem from="1772701629099" duration="2520000" />
+      <workItem from="1772704236102" duration="10531000" />
+      <workItem from="1772761099222" duration="20457000" />
+      <workItem from="1772850708677" duration="13416000" />
+      <workItem from="1772895093726" duration="2036000" />
+      <workItem from="1772936641799" duration="17144000" />
+      <workItem from="1773019645608" duration="17568000" />
+      <workItem from="1773066749855" duration="4336000" />
+      <workItem from="1773107085832" duration="14291000" />
+      <workItem from="1773194846738" duration="18957000" />
+      <workItem from="1773279194785" duration="8015000" />
+      <workItem from="1773297178536" duration="13427000" />
+      <workItem from="1773366651537" duration="10139000" />
+      <workItem from="1773453611266" duration="16969000" />
+      <workItem from="1773541745958" duration="1953000" />
+      <workItem from="1773578542352" duration="9199000" />
+      <workItem from="1773622287539" duration="8285000" />
+      <workItem from="1773663765771" duration="8360000" />
+      <workItem from="1773712666312" duration="8448000" />
+      <workItem from="1773735359485" duration="9644000" />
+      <workItem from="1773816987398" duration="24649000" />
+      <workItem from="1773921443530" duration="9088000" />
+      <workItem from="1773933573195" duration="43000" />
+      <workItem from="1773933624980" duration="16837000" />
+      <workItem from="1773955315081" duration="3310000" />
+      <workItem from="1775566237017" duration="35000" />
+      <workItem from="1777288416530" duration="55000" />
+      <workItem from="1784163216914" duration="6572000" />
+      <workItem from="1784445576736" duration="705000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
